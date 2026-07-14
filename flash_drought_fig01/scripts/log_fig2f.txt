@@ -1,0 +1,4 @@
+loading fields ...
+fields loaded
+partial corrs: -0.40707280975927157 0.3813269382611475 -0.3807971635016664 0.6936298425924705 0.7185942894965293 -0.3337902998916716 -0.3697257716055461
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig2_Seesaw_TwoPathways.png

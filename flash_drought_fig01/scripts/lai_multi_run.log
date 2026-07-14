@@ -1,0 +1,41 @@
+CHI CSV columns: ['year', 'EA_CHI', 'EA_CHI_z', 'Mongolia_CHI', 'S. China_CHI', 'Korea-Japan_CHI']
+  Mongolia: CHI col='Mongolia_CHI', valid=39
+  S.China: CHI col='S. China_CHI', valid=39
+  Korea-Japan: CHI col='Korea-Japan_CHI', valid=36
+
+[1/3] Loading GIMMS LAI4g ...
+  Mongolia: valid=39, mean=0.49
+  S.China: valid=39, mean=2.01
+  Korea-Japan: valid=39, mean=1.66
+
+[2/3] Loading GlobMap V3 ...
+  Mongolia: valid=39, mean=0.45
+  S.China: valid=39, mean=1.56
+  Korea-Japan: valid=39, mean=1.48
+
+[3/3] Loading ERA5 LAI (1982-2020) ...
+  Mongolia: valid=39, mean=1.84
+  S.China: valid=39, mean=4.28
+  Korea-Japan: valid=39, mean=4.86
+
+--- Correlation: MAM LAI vs JA CHI (raw) ---
+
+  [ERA5]
+    Mongolia: r_raw=0.06(p=0.730)  r_detrend=0.04(p=0.824) n.s.
+    S.China: r_raw=-0.01(p=0.945)  r_detrend=-0.03(p=0.866) n.s.
+    Korea-Japan: r_raw=-0.05(p=0.761)  r_detrend=-0.05(p=0.770) n.s.
+
+  [GIMMS]
+    Mongolia: r_raw=0.18(p=0.279)  r_detrend=-0.13(p=0.445) n.s.
+    S.China: r_raw=0.18(p=0.281)  r_detrend=-0.12(p=0.482) n.s.
+    Korea-Japan: r_raw=0.14(p=0.411)  r_detrend=0.29(p=0.091) n.s.
+
+  [GlobMap]
+    Mongolia: r_raw=-0.49(p=0.002)  r_detrend=-0.26(p=0.108) n.s.
+    S.China: r_raw=-0.20(p=0.225)  r_detrend=0.04(p=0.820) n.s.
+    Korea-Japan: r_raw=0.21(p=0.213)  r_detrend=0.21(p=0.208) n.s.
+
+Plotting ...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_LAI_multidata.png
+Done.

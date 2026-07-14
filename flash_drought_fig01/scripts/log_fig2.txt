@@ -1,0 +1,17 @@
+Loading JA Z200/U200/V200/Z850 ...
+1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 
+
+r(KJ,EA) = +0.494
+
+=== VERIFICATION: WAF energy origin (extratropical fraction) ===
+  P1 KJ (raw)     : WAF midlat-jet=0.0855  tropical=0.0152  extratropical-fraction=0.85
+  P2 EA (raw)     : WAF midlat-jet=0.1308  tropical=0.0698  extratropical-fraction=0.65
+  P1 KJ_perpEA    : WAF midlat-jet=0.0796  tropical=0.0418  extratropical-fraction=0.66
+  P2 EA_perpKJ    : WAF midlat-jet=0.1259  tropical=0.0915  extratropical-fraction=0.58
+
+=== VERIFICATION: independent impact (partial correlations) ===
+  KJ_HFD  ~ Z200_KJ : r=+0.634(p=0.000)  | controlling EA: r=+0.694(p=0.000)
+  SEC_HFD ~ Z200_EA : r=+0.681(p=0.000)  | controlling KJ: r=+0.719(p=0.000)
+  cross  KJ_z~SEC_HFD|EA: r=-0.334(p=0.031)   EA_z~KJ_HFD|KJ: r=-0.370(p=0.016)
+
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig2_TwoPathways_Origins.png

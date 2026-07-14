@@ -1,0 +1,52 @@
+Computing Jet Latitude...
+  JetLat mean=42.9N
+Loading TP SAT...
+Can't create file '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Traceback (most recent call last):
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 538, in from_indexpath_or_filestream
+    with compat_create_exclusive(indexpath) as new_index_file:
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/contextlib.py", line 119, in __enter__
+    return next(self.gen)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 504, in compat_create_exclusive
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL)
+PermissionError: [Errno 13] Permission denied: '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Can't read index file '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Traceback (most recent call last):
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 548, in from_indexpath_or_filestream
+    index_mtime = os.path.getmtime(indexpath)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/genericpath.py", line 55, in getmtime
+    return os.stat(filename).st_mtime
+FileNotFoundError: [Errno 2] No such file or directory: '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+  TP SAT entries: 215
+Loading SST...
+  SST entries: 215
+Loading Barents-Kara SIC...
+Loading Sahel precipitation...
+  Sahel precip entries: 215
+
+===== Lead-time Correlation -> Jet Latitude (JA, detrended) =====
+
+Predictor              FM       MAM       AMJ        MJ         J
+                 r     p    r     p    r     p    r     p    r     p  
+TP SAT           +0.106  0.497  +0.407* 0.007  +0.397* 0.008  +0.363* 0.017  +0.295  0.055  
+NW Atl SST       +0.159  0.307  +0.165  0.290  +0.101  0.521  +0.057  0.719  +0.077  0.625  
+IO_BW SST        -0.157  0.314  -0.232  0.135  -0.309* 0.044  -0.352* 0.021  -0.356* 0.019  
+Barents-Kara     -0.150  0.339  -0.008  0.961  -0.028  0.860  -0.083  0.598  -0.157  0.315  
+Sahel Precip     -0.342* 0.025  -0.044  0.779  +0.096  0.538  +0.091  0.563  +0.166  0.287  
+
+Plotting...
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_JetLat_Lead_Comprehensive.png
+
+===== MLR: Best predictors -> Jet Lat =====
+
+Individual (MAM unless noted):
+  TP_SAT(MAM)    : r=+0.407 p=0.0067 ★
+  IO_BW(AMJ)     : r=-0.309 p=0.0438 ★
+  NWAtl(MAM)     : r=+0.165 p=0.2902 
+  BK_SIC(MAM)    : r=-0.008 p=0.9607 
+  Sahel(MAM)     : r=-0.044 p=0.7794 
+
+MLR (TP SAT MAM + IO_BW AMJ):
+  R²_adj=0.178  p_F=0.0074  β_TP=+1.471(p=0.017)  β_IO=-2.407(p=0.112)
+
+All done.

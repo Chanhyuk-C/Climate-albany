@@ -1,0 +1,65 @@
+Computing EAJI...
+  EAJI 1982...
+  EAJI 1992...
+  EAJI 2002...
+  EAJI 2012...
+  EAJI 2022...
+  EAJI valid: 43/43
+Loading SST (months: [2, 3, 4, 5, 6, 7])...
+  SST entries: 258
+Loading SIC...
+  SIC entries: 258
+Building seasonal indices...
+
+===== Lead-time Correlation -> EAJI (JA, detrended) =====
+
+-- North Atlantic SST (40-60N, 60W-0) --
+Season        r        p
+FM      -0.077   0.6237
+MAM     -0.010   0.9511
+AMJ     -0.028   0.8572
+MJ      -0.043   0.7837
+J       -0.045   0.7727
+JJ      -0.037   0.8139
+
+-- WNP SST (10-25N, 120-160E) [Kim et al. 2021] --
+Season        r        p
+FM      +0.011   0.9442
+MAM     +0.052   0.7414
+AMJ     +0.052   0.7418
+MJ      +0.050   0.7503
+J       -0.054   0.7326
+JJ      -0.101   0.5205
+
+-- Arctic SIC (by region & season) --
+Season    Barents Kara    Laptev E.Sib    Chukchi Beau    Total Arctic
+FM        -0.205   p=0.188  +0.017   p=0.913  +0.168   p=0.281  -0.212   p=0.173
+MAM       -0.159   p=0.307  +0.041   p=0.794  +0.220   p=0.157  -0.138   p=0.376
+AMJ       -0.226   p=0.145  +0.069   p=0.662  +0.281   p=0.068  -0.112   p=0.474
+MJ        -0.280   p=0.069  +0.060   p=0.704  +0.276   p=0.073  -0.123   p=0.434
+J         -0.344*  p=0.024  +0.074   p=0.639  +0.305*  p=0.047  -0.087   p=0.577
+JJ        -0.448*  p=0.003  +0.127   p=0.416  +0.283   p=0.065  -0.104   p=0.507
+
+Plotting...
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_NASST_SIC_EAJI_LeadCorr.png
+
+===== Best Correlations Summary =====
+NA SST (FM) -> EAJI:  r=-0.077 p=0.6237
+NA SST (MAM) -> EAJI:  r=-0.010 p=0.9511
+NA SST (AMJ) -> EAJI:  r=-0.028 p=0.8572
+NA SST (MJ) -> EAJI:  r=-0.043 p=0.7837
+NA SST (J) -> EAJI:  r=-0.045 p=0.7727
+NA SST (JJ) -> EAJI:  r=-0.037 p=0.8139
+
+WNP SST (FM) -> EAJI: r=+0.011 p=0.9442
+WNP SST (MAM) -> EAJI: r=+0.052 p=0.7414
+WNP SST (AMJ) -> EAJI: r=+0.052 p=0.7418
+WNP SST (MJ) -> EAJI: r=+0.050 p=0.7503
+WNP SST (J) -> EAJI: r=-0.054 p=0.7326
+WNP SST (JJ) -> EAJI: r=-0.101 p=0.5205
+
+SIC Barents Kara (J) -> EAJI: r=-0.344 p=0.0237 ★
+SIC Barents Kara (JJ) -> EAJI: r=-0.448 p=0.0026 ★
+SIC Chukchi Beau (J) -> EAJI: r=+0.305 p=0.0471 ★
+
+All done.

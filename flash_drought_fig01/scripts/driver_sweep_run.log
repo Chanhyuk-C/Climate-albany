@@ -1,0 +1,29 @@
+Loading ERA5 monthly data for KJ domain ...
+  1992 done (11/44)
+  2003 done (22/44)
+  2014 done (33/44)
+  2025 done (44/44)
+Data loading complete.
+  Sample vpd_ja 2022: 4.58 hPa
+  Sample tp_ja 2022:  352.5 mm
+
+=== Detrended correlations vs KJ CHI ===
+  vpd_ja      : r=0.303 †     r_raw=0.262  [Concurrent]
+  tp_ja       : r=0.272 †     r_raw=0.271  [Concurrent]
+  sw_ja       : r=0.400 **    r_raw=0.401  [Concurrent]
+  omega_ja    : r=0.312 *     r_raw=0.296  [Concurrent]
+  sm_ja       : r=0.481 **    r_raw=0.481  [Concurrent]
+  sm_jun      : r=0.003 n.s.  r_raw=0.003  [Precursor]
+  sm_may      : r=-0.036 n.s.  r_raw=-0.034  [Precursor]
+  tp_amj      : r=-0.069 n.s.  r_raw=-0.069  [Precursor]
+
+Top-7 CHI years: [1982 2025 1988 2018 2014 1994 1989]  CHI=[1.28 1.32 1.37 1.46 1.55 1.57 1.84]
+Bot-7 CHI years: [2005 1983 2009 2002 1992 2020 2007]  CHI=[0.58 0.59 0.66 0.72 0.73 0.81 0.84]
+
+Top-3 drivers: ['sm_ja', 'sw_ja', 'omega_ja']
+MLR (top-3): R=0.497, R²=0.247 ***
+
+Plotting ...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_driver_sweep.png
+Done.

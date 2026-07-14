@@ -1,0 +1,45 @@
+Loading HFD indices...
+  Original  KJ  mean=0.1196  SEC mean=0.4281
+  Qing_relax KJ mean=0.2270  SEC mean=0.7756
+
+Loading Z200/Z500...
+  Z500 EOF1 var=21.3%  EOF2 var=17.0%
+
+============================================================
+Fig3: Z200 → HFD  (Pearson r, LOYO r)
+============================================================
+[Original  ]
+  r(Z200_KJ, KJ_HFD)  = +0.610***   LOYO = +0.507***
+  r(Z200_EA, SEC_HFD) = +0.722***   LOYO = +0.681***
+
+[Qing_relax]
+  r(Z200_KJ, KJ_HFD)  = +0.643***   LOYO = +0.573***
+  r(Z200_EA, SEC_HFD) = +0.647***   LOYO = +0.591***
+
+============================================================
+Fig4: Z500_PC → HFD  (LOYO r)
+============================================================
+[Original  ]
+  PC1 → KJ_HFD  LOYO r = -0.059
+  PC2 → SEC_HFD LOYO r = +0.324*
+
+[Qing_relax]
+  PC1 → KJ_HFD  LOYO r = +0.229
+  PC2 → SEC_HFD LOYO r = +0.525***
+
+============================================================
+Fig2: Partial correlation  Z500 ↔ HFD
+============================================================
+[Original  ]
+  Z500_KJ ~ KJ_HFD  | EA : r=+0.590***
+  Z500_EA ~ SEC_HFD | KJ : r=+0.714***
+  Z500_KJ ~ SEC_HFD | EA : r=-0.152  (cross)
+  Z500_EA ~ KJ_HFD  | KJ : r=-0.035  (cross)
+
+[Qing_relax]
+  Z500_KJ ~ KJ_HFD  | EA : r=+0.650***
+  Z500_EA ~ SEC_HFD | KJ : r=+0.650***
+  Z500_KJ ~ SEC_HFD | EA : r=+0.012  (cross)
+  Z500_EA ~ KJ_HFD  | KJ : r=-0.069  (cross)
+
+Done.

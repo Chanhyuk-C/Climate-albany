@@ -1,0 +1,45 @@
+Computing EAJI (JA)...
+  EAJI 1982...
+  EAJI 1992...
+  EAJI 2002...
+  EAJI 2012...
+  EAJI 2022...
+  EAJI valid: 43/43
+Loading land-sea mask...
+Loading T2m grib (months needed: [2, 3, 4, 5, 6, 7])...
+Can't create file '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Traceback (most recent call last):
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 538, in from_indexpath_or_filestream
+    with compat_create_exclusive(indexpath) as new_index_file:
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/contextlib.py", line 119, in __enter__
+    return next(self.gen)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 504, in compat_create_exclusive
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL)
+PermissionError: [Errno 13] Permission denied: '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Can't read index file '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Traceback (most recent call last):
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 548, in from_indexpath_or_filestream
+    index_mtime = os.path.getmtime(indexpath)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/genericpath.py", line 55, in getmtime
+    return os.stat(filename).st_mtime
+FileNotFoundError: [Errno 2] No such file or directory: '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+  TP SAT entries: 258
+Loading SST (Kuroshio region)...
+  SST Kuroshio entries: 258
+Building seasonal indices...
+
+===== Lead-time Correlation: EAJI vs Kuroshio Gradient & TP SAT =====
+
+Season     Kuro Grad        p    TP SAT        p
+FM        -0.051   0.7452   +0.064   0.6849
+MAM       -0.000   0.9996   +0.342*  0.0246
+AMJ       +0.025   0.8711   +0.291   0.0583
+MJ        +0.069   0.6598   +0.306*  0.0463
+J         +0.038   0.8091   +0.245   0.1128
+JJ        +0.211   0.1744   +0.206   0.1861
+
+Plotting bar chart...
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_Kuroshio_TPSAT_EAJI_LeadCorr.png
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_Kuroshio_TPSAT_EAJI_BestCase.png
+
+All done.

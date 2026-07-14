@@ -1,0 +1,36 @@
+Loading ERA5 Z200 + U200 (1982-2023)...
+  done.
+Loading SEAS5 Z200 + U200 (1993-2016, 25 members)...
+  1995   2000   2005   2010   2015 
+  done.
+
+=================================================================
+PART B: SEAS5 PREDICTABILITY GAP
+=================================================================
+
+--- EAJ std: ERA5 vs SEAS5 ensemble mean ---
+  [ERA5 interannual std]
+    Pre-1999: std=3.690 m/s  mean=+25.904
+    Post-1999: std=4.436 m/s  mean=+27.108
+  [SEAS5 ensemble mean std]
+    Pre-1999: std=0.770 m/s  mean=+27.284
+    Post-1999: std=1.357 m/s  mean=+26.538
+  [SEAS5 ensemble spread (mean std across members)]
+    Pre-1999: mean_spread=3.478 m/s
+    Post-1999: mean_spread=3.401 m/s
+
+--- Z200_EA std: ERA5 vs SEAS5 ensemble mean ---
+    Pre-1999: ERA5_std=15.92m  S5_std=11.91m  ratio=0.75
+    Post-1999: ERA5_std=17.29m  S5_std=11.23m  ratio=0.65
+
+--- SEAS5 예측 스킬 (ensemble mean vs ERA5, 1993-2016) ---
+  r(S5,ERA5)_EAJ: all=+0.163n.s.  pre=+0.661n.s.  post=+0.092n.s.
+  r(S5,ERA5)_Z200_EA: all=+0.511*  pre=+0.918**  post=+0.448n.s.
+  r(S5,ERA5)_Z200_KJ: all=+0.130n.s.  pre=+0.222n.s.  post=+0.424n.s.
+
+--- SEAS5 Z200 → HFD 직접 예측 스킬 ---
+  SEAS5_Z200_KJ→KJ_HFD: all=-0.104n.s.  pre=+0.111n.s.  post=+0.483*
+  SEAS5_Z200_EA→SEC_HFD: all=+0.337n.s.  pre=+0.788*  post=+0.309n.s.
+
+SAVED diag_B_seas5_gap.png
+DONE B

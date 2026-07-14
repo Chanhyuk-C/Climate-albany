@@ -1,0 +1,41 @@
+Loading ERA5-land SM pentad...
+  SM loaded: (3236, 181, 360)  (1980-01-01 ~ 2024-04-26)
+Loading HFD pentad...
+  HFD loaded: (3212, 280, 720)
+Computing SM and HFD area-mean series...
+  done.
+Computing intensification metrics...
+  done.
+
+=================================================================
+PART C: FLASH DROUGHT INTENSIFICATION
+=================================================================
+
+  Max SM decline rate (m³/m³/pentad)
+    KJ  trend: +0.03555/decade  r=+0.022 n.s.
+    SEC trend: -0.10728/decade  r=-0.110 n.s.
+
+  Peak HFD coverage (fraction)
+    KJ  trend: +0.01770/decade  r=+0.407 **
+    SEC trend: +0.07032/decade  r=+0.568 ***
+
+  Onset speed index
+    KJ  trend: +0.00903/decade  r=+0.383 *
+    SEC trend: +0.01214/decade  r=+0.163 n.s.
+
+  Mean episode duration (pentads)
+    KJ  trend: +0.71631/decade  r=+0.341 *
+    SEC trend: +2.13030/decade  r=+0.552 ***
+
+--- 기간별 비교 (1982-2002 vs 2003-2023) ---
+  Max SM decline rate (m³/m³/pen: KJ  P1=6.3067 P2=6.4980 Δ=+0.1912
+                                  SEC P1=4.9351 P2=4.5290 Δ=-0.4061
+  Peak HFD coverage (fraction)  : KJ  P1=0.0582 P2=0.0893 Δ=+0.0311
+                                  SEC P1=0.1466 P2=0.3082 Δ=+0.1616
+  Onset speed index             : KJ  P1=0.0263 P2=0.0443 Δ=+0.0180
+                                  SEC P1=0.0678 P2=0.0894 Δ=+0.0215
+  Mean episode duration (pentads: KJ  P1=1.7143 P2=3.0000 Δ=+1.2857
+                                  SEC P1=4.4365 P2=9.3730 Δ=+4.9365
+
+SAVED diag_C_intensification.png
+DONE C

@@ -1,0 +1,47 @@
+Loading Z200...
+
+============================================================
+TEHD (Jeong et al. 2025) vs v2_seesaw indices
+============================================================
+
+--- 단순 상관 (detrended) ---
+  r(TEHD      , Z200_KJ   ) = +0.578 ***
+  r(TEHD      , Z200_EA   ) = +0.460 **
+  r(TEHD      , KJ_HFD    ) = +0.101 n.s.
+  r(TEHD      , SEC_HFD   ) = +0.313 *
+  r(TEHD      , Iran_Z200 ) = +0.260 n.s.
+  r(ER only   , Z200_KJ   ) = +0.359 *
+  r(ER only   , Z200_EA   ) = +0.403 **
+  r(NEA only  , Z200_KJ   ) = +0.680 ***
+  r(NEA only  , Z200_EA   ) = +0.404 **
+
+--- 편상관 ---
+  pcorr(TEHD, Z200_KJ | Z200_EA) = +0.527 ***
+  pcorr(TEHD, Z200_EA | Z200_KJ) = +0.381 *
+  pcorr(TEHD, Z200_KJ | Iran_Z200) = +0.537 ***
+  pcorr(TEHD, Z200_EA | Iran_Z200) = +0.396 **
+  pcorr(Iran_Z200, Z200_KJ | TEHD) = +0.468 **
+  pcorr(Iran_Z200, Z200_EA | TEHD) = +0.601 ***
+
+--- TEHD와 Iran Z200의 관계 ---
+  r(TEHD, Iran_Z200) = +0.260 n.s.
+  r(ER,   Iran_Z200) = +0.100 n.s.  [ER=upstream of SRP]
+  r(NEA,  Iran_Z200) = +0.377 *  [NEA=downstream of SRP]
+
+--- TEHD 분기 가설: ER → KJ 경로, NEA → SEC 경로? ---
+  ER   : →Z200_KJ=+0.359*  →Z200_EA=+0.403**  →KJ_HFD=-0.027n.s.  →SEC_HFD=+0.320*
+  NEA  : →Z200_KJ=+0.680***  →Z200_EA=+0.404**  →KJ_HFD=+0.224n.s.  →SEC_HFD=+0.221n.s.
+  TEHD : →Z200_KJ=+0.578***  →Z200_EA=+0.460**  →KJ_HFD=+0.101n.s.  →SEC_HFD=+0.313*
+
+--- 연도별 TEHD (참조) ---
+  Year     TEHD_dt   Z200_KJ_dt   Z200_EA_dt
+  1988: TEHD=+1.375  KJ=+53.0m  EA=+11.9m
+  2009: TEHD=-1.037  KJ=-70.0m  EA=+4.5m
+  2010: TEHD=+1.526  KJ=+28.0m  EA=+16.2m
+  2015: TEHD=-1.493  KJ=-39.8m  EA=-31.7m
+  2016: TEHD=+1.432  KJ=+37.7m  EA=+12.9m
+  2018: TEHD=+1.110  KJ=+89.3m  EA=+9.9m
+  2019: TEHD=-1.003  KJ=-23.0m  EA=-1.3m
+  2022: TEHD=+0.831  KJ=-2.6m  EA=+35.1m
+
+DONE

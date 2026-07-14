@@ -1,0 +1,78 @@
+Computing ZE (JA)...
+  ZE valid: 43/43
+Computing EAJI (JA)...
+  EAJI 1982...
+  EAJI 1992...
+  EAJI 2002...
+  EAJI 2012...
+  EAJI 2022...
+  EAJI valid: 43/43
+Computing EA Jet Latitude (JA)...
+  Jet 1982...
+  Jet 1992...
+  Jet 2002...
+  Jet 2012...
+  Jet 2022...
+  Jet Lat mean=42.9N
+Computing KJ HFD frequency (JA)...
+  KJ HFD mean=12.1%
+Loading SST for all lead seasons...
+  Months needed: [2, 3, 4, 5, 6, 7]
+  SST month 2 loaded.
+  SST month 3 loaded.
+  SST month 4 loaded.
+  SST month 5 loaded.
+  SST month 6 loaded.
+  SST month 7 loaded.
+  FM: IOD std=0.330  Nino34 std=0.861
+  MAM: IOD std=0.247  Nino34 std=0.612
+  AMJ: IOD std=0.281  Nino34 std=0.547
+  MJ: IOD std=0.366  Nino34 std=0.575
+  J: IOD std=0.421  Nino34 std=0.625
+  JJ: IOD std=0.422  Nino34 std=0.637
+
+===== Lead-time Correlation Summary =====
+
+-- Target: Jet Lat --
+Season                IOD  p     IO_BW  p    Nino34  p
+FM               +0.171   0.2743  -0.157   0.3144  -0.174   0.2640
+MAM              +0.049   0.7551  -0.232   0.1350  -0.227   0.1428
+AMJ              -0.159   0.3092  -0.309*  0.0438  -0.274   0.0753
+MJ               -0.242   0.1174  -0.352*  0.0207  -0.280   0.0688
+J                -0.166   0.2873  -0.356*  0.0193  -0.275   0.0739
+JJ               -0.059   0.7088  -0.333*  0.0292  -0.215   0.1653
+
+-- Target: ZE --
+Season                IOD  p     IO_BW  p    Nino34  p
+FM               -0.033   0.8331  +0.586*  0.0000  +0.642*  0.0000
+MAM              +0.104   0.5066  +0.650*  0.0000  +0.546*  0.0002
+AMJ              +0.191   0.2195  +0.647*  0.0000  +0.411*  0.0062
+MJ               +0.199   0.2002  +0.617*  0.0000  +0.298   0.0520
+J                +0.152   0.3321  +0.555*  0.0001  +0.238   0.1239
+JJ               -0.019   0.9031  +0.570*  0.0001  +0.131   0.4021
+
+-- Target: EAJI --
+Season                IOD  p     IO_BW  p    Nino34  p
+FM               +0.082   0.5994  -0.144   0.3580  -0.080   0.6110
+MAM              +0.069   0.6624  -0.189   0.2255  -0.165   0.2892
+AMJ              -0.052   0.7395  -0.234   0.1302  -0.195   0.2107
+MJ               -0.109   0.4859  -0.266   0.0841  -0.197   0.2043
+J                -0.075   0.6317  -0.280   0.0694  -0.161   0.3012
+JJ               -0.024   0.8771  -0.290   0.0589  -0.110   0.4813
+
+-- Target: KJ HFD --
+Season                IOD  p     IO_BW  p    Nino34  p
+FM               +0.140   0.3712  -0.038   0.8079  +0.044   0.7787
+MAM              +0.230   0.1387  -0.082   0.6032  +0.038   0.8082
+AMJ              +0.139   0.3747  -0.135   0.3871  +0.038   0.8065
+MJ               +0.103   0.5127  -0.157   0.3145  +0.034   0.8281
+J                +0.073   0.6419  -0.219   0.1589  +0.033   0.8351
+JJ               +0.086   0.5837  -0.235   0.1298  +0.022   0.8911
+
+Plotting Figure 1 (lead-time correlation bars)...
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_IOD_ENSO_LeadCorr_Bar.png
+
+Best predictor: IO_BW (MAM) -> ZE: r=0.650 p=0.0000
+Plotting Figure 2 (best-case)...
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_IOD_ENSO_LeadCorr_BestCase.png
+All done.

@@ -1,0 +1,87 @@
+Loading Z200 + U200...
+Loading SST...
+Computing indices...
+
+============================================================
+Q1: JET LATITUDE vs Z200_KJ / Z200_EA
+============================================================
+  r(jetlat, Z200_KJ) = +0.690 ***
+  r(jetlat, Z200_EA) = -0.133 n.s.
+  r(jetlat, KJ_HFD) = +0.364 *
+  r(jetlat, SEC_HFD) = -0.087 n.s.
+
+  → Jet NORTH (+jetlat) → Z200_KJ r=+0.690 ***
+  → Jet NORTH (+jetlat) → Z200_EA r=-0.133 n.s.
+  → r(Z200_KJ, Z200_EA) = +0.280
+  → Expected: KJ positive, EA negative (seesaw)
+
+============================================================
+Q2: TROPICAL (Phil SST / SCS SST) vs WAVE-TRAIN (Iran Z200)
+============================================================
+
+  --- KJ PATHWAY (Z200_KJ) ---
+  r(Phil_SST_MAM, Z200_KJ) = +0.333 *  [Tropical]
+  r(Iran_Z200_JA, Z200_KJ) = +0.519 ***  [Wave-train]
+  pcorr(Phil_SST, Z200_KJ | Iran_Z200) = +0.481 **
+  pcorr(Iran_Z200, Z200_KJ | Phil_SST) = +0.607 ***
+
+  --- SEC PATHWAY (Z200_EA) ---
+  r(SCS_SST_DJF,  Z200_EA) = +0.454 **  [Tropical]
+  r(Iran_Z200_JA, Z200_EA) = +0.635 ***  [Wave-train]
+  pcorr(SCS_SST,  Z200_EA | Iran_Z200) = +0.439 **
+  pcorr(Iran_Z200, Z200_EA | SCS_SST ) = +0.627 ***
+
+  --- Co-occurrence of both drivers ---
+  r(Phil_SST_MAM, Iran_Z200_JA) = -0.142 n.s.
+  (positive = tropical & wave-train co-activate; negative = compensating)
+
+  --- 15-yr running r(Phil_SST, Z200_KJ) ---
+  1982-1996: r = +0.487
+  1989-2003: r = +0.339
+  1996-2010: r = +0.043
+  2003-2017: r = +0.214
+  2009-2023: r = +0.337
+
+  --- 15-yr running r(Iran_Z200, Z200_KJ) ---
+  1982-1996: r = +0.636
+  1989-2003: r = +0.501
+  1996-2010: r = +0.365
+  2003-2017: r = +0.314
+  2009-2023: r = +0.655
+
+============================================================
+Q3: JET VARIABILITY TREND + WNPSH EXPANSION
+============================================================
+
+  Jet latitude statistics:
+  1982-2002: mean=46.91°N, std=1.62°
+  2003-2023:  mean=46.88°N, std=1.25°
+  F-test (variance change): F=0.599, p=0.260 n.s.
+
+  Jet latitude linear trend: +0.093°N/decade  n.s.
+  WNPSH area trend (Z200>12520m): +60.57%/decade  ***
+  (normalised by mean area)
+  Jet speed (35-50N,120-160E) trend: -0.182 m/s/decade  n.s.
+
+  15-yr rolling jet latitude std:
+  1982-1996: std=1.689°
+  1987-2001: std=1.708°
+  1992-2006: std=1.549°
+  1997-2011: std=1.281°
+  2002-2016: std=1.399°
+  2007-2021: std=1.116°
+
+  --- Joint intensification: Phil_SST trend + Iran_Z200 trend ---
+  Phil SST (MAM) raw trend: 1.832 K/decade  ***
+  Iran Z200 (JA) raw trend: 6.4 m/decade  *
+
+  Decadal means (Phil_SST, Iran_Z200, Z200_KJ, Z200_EA, Jetlat):
+  1982-1991: Phil=301.22K  Iran_Z200=12442m  Z200_KJ=12266m  Z200_EA=12479m  Jet=46.8°N
+  1992-2001: Phil=301.33K  Iran_Z200=12444m  Z200_KJ=12279m  Z200_EA=12479m  Jet=47.2°N
+  2002-2011: Phil=301.53K  Iran_Z200=12436m  Z200_KJ=12275m  Z200_EA=12493m  Jet=46.3°N
+  2012-2023: Phil=301.74K  Iran_Z200=12462m  Z200_KJ=12309m  Z200_EA=12512m  Jet=47.2°N
+
+Plotting diagnostic figure...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/diag_three_questions.png
+DONE

@@ -1,0 +1,29 @@
+##### plot_Fig2_Seesaw_TwoPathways
+SAVED Fig2_Seesaw_TwoPathways.png/pdf
+exit 0
+##### plot_Fig3_TwoPathways
+LOYO...
+  r(Z200_KJ,KJ_HFD)=+0.563***, LOYO=+0.435**
+  r(Z200_EA,SEC_HFD)=+0.625***, LOYO=+0.541***
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/Fig3_TwoPathways.png
+exit 0
+##### plot_Fig4_SST_Predictors
+LOYO...
+PC1→KJ HFD LOYO:   r=+0.435**
+PC2→SEC HFD LOYO:  r=+0.541***
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/Fig4_SST_Predictors.png
+exit 0
+##### plot_Fig5_Predictability
+Computing LOYO ceiling (PC-based)...
+Loading SEAS5...
+  SEAS5 loaded: 24/24 years
+  LOYO ceiling (full):      r=+0.435**
+  LOYO ceiling (S5 period): r=+0.219n.s.
+  SEAS5 PC1 skill:          r=+0.129n.s.
+  SEAS5 PC1→KJ HFD:         r=-0.221n.s.
+  LOYO ceiling (full):      r=+0.541***
+  LOYO ceiling (S5 period): r=+0.615**
+  SEAS5 PC2 skill:          r=+0.142n.s.
+  SEAS5 PC2→SEC HFD:        r=+0.149n.s.
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/Fig5_Predictability.png
+exit 0

@@ -1,0 +1,60 @@
+Loading Z200 + U200...
+Loading SST...
+
+=================================================================
+EAJ VARIABILITY (Lin et al. 2024 replication)
+  EAJ exit: U200, 38.5-44.5°N, 90-123°E, JA
+=================================================================
+
+  P1 (1982-1998): std = 1.717 m/s
+  P2 (1999-2023): std = 4.451 m/s
+  Change: +159.3%  (Lin et al. report ~140%)
+  Levene test: F=6.880, p=0.0123 *
+  Bartlett test: χ²=13.480, p=0.0002 ***
+
+  15-yr rolling EAJ (U200) std:
+    1982-1996: EAJ_std=1.721 m/s  Jetlat_std=1.748°
+    1987-2001: EAJ_std=2.992 m/s  Jetlat_std=1.768°
+    1992-2006: EAJ_std=4.018 m/s  Jetlat_std=1.603°
+    1997-2011: EAJ_std=4.564 m/s  Jetlat_std=1.326°
+    2002-2016: EAJ_std=4.563 m/s  Jetlat_std=1.448°
+    2007-2021: EAJ_std=3.743 m/s  Jetlat_std=1.155°
+    2009-2023: EAJ_std=4.054 m/s  Jetlat_std=1.206°
+
+  Trend of EAJ std:   +0.6778 (m/s)/decade, p=0.000 ***
+  Trend of Jetlat std:-0.2662 °/decade,   p=0.000 ***
+
+=================================================================
+EAJ vs Z200_KJ / Z200_EA  (our seesaw boxes)
+=================================================================
+  r(EAJ, Z200_KJ) = -0.245 n.s.
+  r(EAJ, Z200_EA) = +0.577 ***
+  r(EAJ, KJ_HFD) = -0.206 n.s.
+  r(EAJ, SEC_HFD) = +0.594 ***
+
+  r(WPJ, Z200_KJ) = -0.748 ***
+  r(WPJ, Z200_EA) = -0.041 n.s.
+  r(EAJ, WPJ)     = +0.122 n.s.  ← seesaw if negative
+
+=================================================================
+WAVE-TRAIN (Iran Z200) role in EAJ variability increase
+=================================================================
+  Iran Z200 detrended std P1: 20.4 m
+  Iran Z200 detrended std P2: 21.7 m  (+6.2%)
+  Phil SST std P1: 0.281 K
+  Phil SST std P2: 0.210 K  (-25.5%)
+
+  r(Iran_Z200, EAJ) = +0.216 n.s.  [wave-train → EAJ]
+  r(Phil_SST,  EAJ) = -0.094 n.s.  [tropical → EAJ]
+
+=================================================================
+EAJ VARIABILITY → HFD connection (compound mechanism)
+=================================================================
+  High EAJ years (>3.55): [2003 2009 2013 2022]
+  Low  EAJ years (<-3.55): [1999 2000 2002 2015 2016]
+  KJ HFD: high-EAJ=0.025  low-EAJ=0.042  all=0.037
+  SEC HFD: high-EAJ=0.306  low-EAJ=0.099  all=0.121
+
+Plotting...
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/diag_EAJ_variability.png
+DONE

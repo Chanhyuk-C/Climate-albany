@@ -1,0 +1,19 @@
+Loading HFD...
+Loading ERA5 Z200...
+Computing EOF...
+Computing LOYO ceiling (PC-based)...
+Loading SEAS5...
+  SEAS5 loaded: 24/24 years
+
+KJ Pathway (PC1):
+  LOYO ceiling (full):      r=+0.296n.s.
+  LOYO ceiling (S5 period): r=-0.028n.s.
+  SEAS5 PC1 skill:          r=-0.245n.s.
+  SEAS5 PC1→KJ HFD:         r=+0.060n.s.
+
+SEC Pathway (PC2):
+  LOYO ceiling (full):      r=+0.380*
+  LOYO ceiling (S5 period): r=+0.177n.s.
+  SEAS5 PC2 skill:          r=+0.177n.s.
+  SEAS5 PC2→SEC HFD:        r=-0.229n.s.
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig5_Predictability.png

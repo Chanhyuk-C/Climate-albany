@@ -1,0 +1,44 @@
+Loading Z200 monthly (Mar-Aug)...
+  done.
+Loading HFD pentad...
+  done.
+
+=================================================================
+PART A: EARLY WARNING — Lead-lag correlation
+=================================================================
+
+--- KJ HFD 예측: Z200_KJ(month M) → KJ_HFD ---
+  Z200_KJ(Jun) → KJ_Jul HFD: r=+0.276 n.s.
+  Z200_KJ(Jun) → KJ_Aug HFD: r=+0.301 n.s.
+  Z200_KJ(Jun) → KJ_JA HFD: r=+0.324 *
+  Z200_KJ(Jul) → KJ_Jul HFD: r=+0.521 ***
+  Z200_KJ(Jul) → KJ_Aug HFD: r=+0.592 ***
+  Z200_KJ(Jul) → KJ_JA HFD: r=+0.624 ***
+  Z200_KJ(Aug) → KJ_Jul HFD: r=+0.204 n.s.
+  Z200_KJ(Aug) → KJ_Aug HFD: r=+0.569 ***
+  Z200_KJ(Aug) → KJ_JA HFD: r=+0.414 **
+
+--- SEC HFD 예측: Z200_EA(month M) → SEC_HFD ---
+  Z200_EA(Jun) → SEC_Jul HFD: r=-0.006 n.s.
+  Z200_EA(Jun) → SEC_Aug HFD: r=-0.152 n.s.
+  Z200_EA(Jun) → SEC_JA HFD: r=-0.103 n.s.
+  Z200_EA(Jul) → SEC_Jul HFD: r=+0.664 ***
+  Z200_EA(Jul) → SEC_Aug HFD: r=+0.373 *
+  Z200_EA(Jul) → SEC_JA HFD: r=+0.566 ***
+  Z200_EA(Aug) → SEC_Jul HFD: r=+0.469 **
+  Z200_EA(Aug) → SEC_Aug HFD: r=+0.634 ***
+  Z200_EA(Aug) → SEC_JA HFD: r=+0.644 ***
+
+Computing spatial correlation maps (Jul Z200 → Aug HFD)...
+  done.
+
+SAVED diag_A_early_warning.png
+
+--- 핵심 수치 요약 ---
+  Z200_KJ(May)→Aug KJ: r=+0.116n.s.  Z200_KJ(May)→JA KJ: r=-0.051n.s.
+  Z200_EA(May)→Aug SEC: r=-0.008n.s.  Z200_EA(May)→JA SEC: r=+0.080n.s.
+  Z200_KJ(Jun)→Aug KJ: r=+0.301n.s.  Z200_KJ(Jun)→JA KJ: r=+0.324*
+  Z200_EA(Jun)→Aug SEC: r=-0.152n.s.  Z200_EA(Jun)→JA SEC: r=-0.103n.s.
+  Z200_KJ(Jul)→Aug KJ: r=+0.592***  Z200_KJ(Jul)→JA KJ: r=+0.624***
+  Z200_EA(Jul)→Aug SEC: r=+0.373*  Z200_EA(Jul)→JA SEC: r=+0.566***
+DONE A

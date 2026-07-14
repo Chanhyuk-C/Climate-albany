@@ -1,0 +1,63 @@
+Loading Z200/Z250/U200 monthly...
+  1990   2000   2010   2020 
+  done.
+
+=================================================================
+PART 1: TREND ATTRIBUTION
+=================================================================
+
+--- 예측변수 자체 추세 ---
+  TEHD        : +0.56598/decade  r²=0.539  ***
+  WPJ         : -0.82088/decade  r²=0.088  n.s.
+  EAJ_speed   : -0.03631/decade  r²=0.000  n.s.
+  Z200_KJ     : +14.44275/decade  r²=0.202  **
+  Z200_EA     : +11.64241/decade  r²=0.458  ***
+  KJ_HFD      : +0.00821/decade  r²=0.110  *
+  SEC_HFD     : +0.04950/decade  r²=0.398  ***
+
+--- KJ_HFD 추세 귀인 ---
+  KJ_HFD 총 추세: +0.00821/decade
+  MLR R²(TEHD+WPJ): 0.200
+    TEHD         기여: +0.00220/decade  (+26.8%)
+    WPJ          기여: +0.00274/decade  (+33.4%)
+    미설명          잔여: +0.00328/decade  (+39.9%)
+
+--- SEC_HFD 추세 귀인 ---
+  SEC_HFD 총 추세: +0.04950/decade
+  MLR R²(TEHD+EAJ): 0.630
+    TEHD         기여: +0.03760/decade  (+76.0%)
+    EAJ_speed    기여: -0.00047/decade  (-1.0%)
+    미설명          잔여: +0.01237/decade  (+25.0%)
+
+--- Joint HFD (min of KJ,SEC) 추세 귀인 ---
+  Joint trend: +0.00980/decade
+  r(TEHD, Joint) = +0.389 *
+  TEHD 기여: +0.00672/decade  (68.6%)
+
+=================================================================
+PART 2: DECADAL SHIFT IN PREDICTABILITY
+=================================================================
+
+--- 15-year 슬라이딩 상관 (전/후반 평균) ---
+  Z200_KJ → KJ_HFD         :  pre-1999=+0.769  post-1999=+0.541  Δ=-0.228
+  Z200_EA → SEC_HFD        :  pre-1999=+0.545  post-1999=+0.833  Δ=+0.288
+  EAJ → Z200_EA            :  pre-1999=+0.317  post-1999=+0.601  Δ=+0.283
+  WPJ → Z200_KJ            :  pre-1999=-0.771  post-1999=-0.682  Δ=+0.089
+  TEHD → KJ_HFD            :  pre-1999=+0.028  post-1999=+0.231  Δ=+0.203
+  TEHD → SEC_HFD           :  pre-1999=+0.142  post-1999=+0.344  Δ=+0.201
+
+--- 기간 분할 상관 (1982-2002 vs 2003-2023) ---
+  Z200_KJ → KJ_HFD         :  P1=+0.753***  P2=+0.603**  Δ=-0.150
+  Z200_EA → SEC_HFD        :  P1=+0.557**  P2=+0.824***  Δ=+0.267
+  EAJ → Z200_EA            :  P1=+0.199n.s.  P2=+0.487*  Δ=+0.289
+  WPJ → Z200_KJ            :  P1=-0.756***  P2=-0.739***  Δ=+0.017
+  TEHD → KJ_HFD            :  P1=+0.114n.s.  P2=+0.407n.s.  Δ=+0.293
+  TEHD → SEC_HFD           :  P1=+0.279n.s.  P2=+0.469*  Δ=+0.190
+
+--- EAJ 속도 std 변화 ---
+  1982-1998: mean=+27.946  std=1.717 m/s
+  1999-2023: mean=+27.150  std=4.451 m/s
+  std 증가율: 159.3%
+
+DONE
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/diagnostics/diag_trend_decadal.png

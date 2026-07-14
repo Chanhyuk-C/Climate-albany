@@ -1,0 +1,39 @@
+[1/3] Loading ERA5_INPUT pentad (Tair, Rainf, SWdown) ...
+  ERA5_INPUT: 3358 total pentads, 552 JA pentads
+  KJ subset: 30 lat × 40 lon
+  Sample Tair Jul1982: 21.6°C
+  Sample Rainf Jul1982: 5.9 mm/d
+  Sample SWdown Jul1982: 249.8 W/m²
+[2/3] Loading SM pentad (ERA5-land 0.1°) for KJ ...
+  SM pentad: 3212 total, 528 JA pentads
+  SM KJ subset: 150 lat × 200 lon  (~0.1°)
+  SM loaded: shape=(528, 150, 200), sample=0.985
+  HFD active pentads: 0 / 528 (0.0%)
+  n_ev_pent range: 0–0 per year
+  Years with ev data: 0/44
+
+=== Correlations: external atmospheric drivers vs KJ CHI ===
+Driver                                r_full   sig   r_event   sig
+----------------------------------------------------------------------
+  Tair                             : r=+0.286 †        r_ev=+nan      
+  Rainf (−)                        : r=+0.162 n.s.     r_ev=+nan      
+  SWdown                           : r=+0.338 *        r_ev=+nan      
+  VPD (ref)                        : r=+0.341 *        r_ev=+nan      
+
+Plotting ...
+ ** On entry to DLASCL parameter number  4 had an illegal value
+ ** On entry to DLASCL parameter number  4 had an illegal value
+ ** On entry to DLASCL parameter number  4 had an illegal value
+ ** On entry to DLASCL parameter number  4 had an illegal value
+ ** On entry to DLASCL parameter number  5 had an illegal value
+ ** On entry to DLASCL parameter number  4 had an illegal value
+Traceback (most recent call last):
+  File "/data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/scripts/Fig_CHI_external_driver.py", line 391, in <module>
+    m, b = np.polyfit(nev_dt[valid_n], chi_dt[valid_n], 1)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/numpy/lib/_polynomial_impl.py", line 658, in polyfit
+    c, resids, rank, s = lstsq(lhs, rhs, rcond)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/numpy/linalg/_linalg.py", line 2508, in lstsq
+    x, resids, rank, s = gufunc(a, b, rcond, signature=signature)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/numpy/linalg/_linalg.py", line 116, in _raise_linalgerror_lstsq
+    raise LinAlgError("SVD did not converge in Linear Least Squares")
+numpy.linalg.LinAlgError: SVD did not converge in Linear Least Squares

@@ -1,0 +1,36 @@
+[1/5] Loading SWE (FM) ...
+[2/5] Loading snow cover (FM) ...
+[3/5] Loading T2m (FM, for partial corr) ...
+   T2m converted K→C (sample median was 262.7 K)
+   Land pixels: 3299, Snow-relevant: 2403
+[4/5] Trend maps ...
+[5/5] Regional correlations ...
+
+  Mongolia:
+    FM SWE  raw: r=-0.22  p=0.149  n.s.
+    FM SWE  det: r=-0.09   p=0.546  n.s.
+    FM SWE  partial(|T2m): r=-0.09  p=0.540  n.s.
+    MAM SWE det: r=-0.01  p=0.965  n.s.
+    FM snowc det: r=-0.09  p=0.573  n.s.
+    FM snowc partial(|T2m): r=-0.10  p=0.523  n.s.
+
+  S.China:
+    FM SWE  raw: r=-0.08  p=0.604  n.s.
+    FM SWE  det: r=0.06   p=0.695  n.s.
+    FM SWE  partial(|T2m): r=-0.04  p=0.779  n.s.
+    MAM SWE det: r=-0.00  p=0.989  n.s.
+    FM snowc det: r=0.10  p=0.512  n.s.
+    FM snowc partial(|T2m): r=-0.02  p=0.917  n.s.
+
+  Korea-Japan:
+    FM SWE  raw: r=-0.06  p=0.704  n.s.
+    FM SWE  det: r=-0.06   p=0.702  n.s.
+    FM SWE  partial(|T2m): r=-0.07  p=0.683  n.s.
+    MAM SWE det: r=-0.13  p=0.432  n.s.
+    FM snowc det: r=-0.07  p=0.679  n.s.
+    FM snowc partial(|T2m): r=-0.08  p=0.624  n.s.
+
+Plotting ...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_Snow_v1.png
+Done.

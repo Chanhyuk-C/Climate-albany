@@ -1,0 +1,21 @@
+Loading monthly data for KJ + EA spatial maps ...
+  Done.
+
+=== Monthly breakdown correlations vs KJ CHI ===
+  SW Jun: r=-0.042 n.s. 
+  SW Jul: r=+0.502 ***  
+  SW Aug: r=+0.047 n.s. 
+  SW JA : r=+0.400 **   
+  Omega Jun: r=+0.004 n.s. 
+  Omega Jul: r=+0.486 **   
+  Omega Aug: r=-0.087 n.s. 
+  Omega JA : r=+0.312 *    
+  Prec Jun: r=+0.010 n.s. 
+  Prec Jul: r=+0.442 **   
+  Prec Aug: r=-0.113 n.s. 
+  Prec JA : r=+0.272 †    
+
+Plotting ...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_July_driver.png
+Done.

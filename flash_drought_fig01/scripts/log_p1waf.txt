@@ -1,0 +1,12 @@
+Loading JA Z200/U200/V200 (+Z850)...
+1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 
+DBG z2 finite=1.000 lats=[80. 79.]..[1. 0.] nlat=81 nlon=360
+DBG kj finite=1.000 kj_std finite=1.000 la.sum=16 lo.sum=26 w.sum=11.758
+DBG z2_reg finite=1.000
+
+=== WAF orientation diagnostics ===
+global max|F|=33.6141  z2_reg max|.|=44.59 m/sigma
+Midlat jet corridor 35-50N,40-120E : |Fx|=0.0675 |Fy|=0.0550  Fy/Ftot=0.45
+Tropical WNP 10-25N,120-150E       : |Fx|=0.0070 |Fy|=0.0117  Fy/Ftot=0.62
+v200 sign-changes along 40N (0-140E): 7  (Silk-Road wavetrain if >=4)
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/diag_Pathway1_WAF_origin.png

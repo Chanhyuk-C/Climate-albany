@@ -1,0 +1,67 @@
+Computing ZE...
+  ZE valid: 43/43
+Computing EAJI...
+  EAJI valid: 43/43
+Loading SST...
+    sst 1982...
+    sst 1992...
+    sst 2002...
+    sst 2012...
+    sst 2022...
+Loading Sea Ice...
+    siconc 1982...
+    siconc 1992...
+    siconc 2002...
+    siconc 2012...
+    siconc 2022...
+Correlating ZE vs SST...
+    MAM: n_sig=11790
+    AM: n_sig=10287
+    AMJ: n_sig=10477
+Correlating EAJI vs SST...
+    MAM: n_sig=617
+    AM: n_sig=600
+    AMJ: n_sig=4741
+Correlating ZE vs SIC...
+    MAM: n_sig=875
+    AM: n_sig=890
+    AMJ: n_sig=966
+Correlating EAJI vs SIC...
+    MAM: n_sig=610
+    AM: n_sig=615
+    AMJ: n_sig=475
+
+=== Significant cells (p<0.05) ===
+  ZE   × MAM SST : 11790
+  ZE   × AM SST : 10287
+  ZE   × AMJ SST : 10477
+  EAJI × MAM SST :   617
+  EAJI × AM SST :   600
+  EAJI × AMJ SST :  4741
+  ZE   × MAM SIC :   875
+  ZE   × AM SIC :   890
+  ZE   × AMJ SIC :   966
+  EAJI × MAM SIC :   610
+  EAJI × AM SIC :   615
+  EAJI × AMJ SIC :   475
+
+=== Atlantic SST (70W-40E, 0-75N) significant cells ===
+  ZE   × MAM: 746/5000
+  ZE   × AM: 716/5000
+  ZE   × AMJ: 805/5000
+  EAJI × MAM: 43/5000
+  EAJI × AM: 38/5000
+  EAJI × AMJ: 31/5000
+
+=== Arctic SIC (>60N) significant cells ===
+  ZE   × MAM: 438/6763
+  ZE   × AM: 462/6724
+  ZE   × AMJ: 485/6729
+  EAJI × MAM: 336/6763
+  EAJI × AM: 383/6724
+  EAJI × AMJ: 305/6729
+
+Plotting...
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_SeaIce_Atlantic_ZE_EAJI.pdf
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_SeaIce_Atlantic_ZE_EAJI.png
+[DONE]

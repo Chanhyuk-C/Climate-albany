@@ -1,0 +1,81 @@
+Loading data...
+  HFD shape (JA): (528, 100, 170), lat 15.25–64.75
+  Loading SM...
+  Aligning SM → HFD times...
+  Common time steps: 528
+  Loading VPD...
+  VPD nearest-neighbor matched: 528 steps (max offset: 86400s)
+Computing climatologies...
+  Climatologies done.
+Computing CHI...
+  CHI computed.
+Annual aggregation...
+  Annual aggregation done.
+Computing trend maps...
+  Trend maps done.
+  Cache saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/chi_spatial_cache.npz
+Regional time series...
+  Mongolia CHI: Sen=0.077/dec, p=0.0005
+  Mongolia SM_severity: Sen=0.143/dec, p=0.0005
+  Mongolia VPD: Sen=-0.004/dec, p=0.7066
+  S. China CHI: Sen=0.066/dec, p=0.0005
+  S. China SM_severity: Sen=0.034/dec, p=0.0875
+  S. China VPD: Sen=0.104/dec, p=0.0005
+  Korea-Japan CHI: Sen=0.006/dec, p=0.7121
+  Korea-Japan SM_severity: Sen=-0.085/dec, p=0.1519
+  Korea-Japan VPD: Sen=0.088/dec, p=0.0040
+Computing ZE and EAJI...
+  EAJI computed (non-NaN: 44)
+Driver correlations...
+  Mongolia CHI ~ ZE: r=0.190, p=0.2274
+  Mongolia CHI ~ EAJI: r=-0.036, p=0.8188
+  S. China CHI ~ ZE: r=0.146, p=0.3548
+  S. China CHI ~ EAJI: r=0.254, p=0.0958
+  Korea-Japan CHI ~ ZE: r=-0.003, p=0.9879
+  Korea-Japan CHI ~ EAJI: r=0.206, p=0.1957
+VPD decomposition...
+  Mongolia: ΔT2m=0.218 σ/dec, ΔVPD=0.182 σ/dec
+  S. China: ΔT2m=0.228 σ/dec, ΔVPD=0.175 σ/dec
+  Korea-Japan: ΔT2m=0.274 σ/dec, ΔVPD=0.177 σ/dec
+Identifying unprecedented events...
+  Top-5 EA CHI years: [2022, 2015, 2023, 2025, 2011]
+Plotting...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_compound_intensity.png
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_compound_intensity.pdf
+
+Regional CHI trend summary:
+     region      metric  sen_per_decade    ci_low  ci_high  bootstrap_p
+   Mongolia         CHI        0.077464  0.040173 0.111036     0.000500
+   Mongolia SM_severity        0.142638  0.080123 0.188858     0.000500
+   Mongolia         VPD       -0.004131 -0.051728 0.078914     0.706647
+   S. China         CHI        0.066327  0.041245 0.105403     0.000500
+   S. China SM_severity        0.034294 -0.001997 0.076324     0.087456
+   S. China         VPD        0.104257  0.070704 0.157881     0.000500
+Korea-Japan         CHI        0.005968 -0.056831 0.055393     0.712144
+Korea-Japan SM_severity       -0.085052 -0.217566 0.010776     0.151924
+Korea-Japan         VPD        0.088108  0.044656 0.158984     0.003998
+
+Driver correlation summary:
+     region driver         r        p  n
+   Mongolia     ZE  0.190272 0.227450 42
+   Mongolia   EAJI -0.035546 0.818814 44
+   S. China     ZE  0.146430 0.354789 42
+   S. China   EAJI  0.254288 0.095772 44
+Korea-Japan     ZE -0.002517 0.987869 39
+Korea-Japan   EAJI  0.206273 0.195696 41
+
+Top-10 unprecedented events:
+ year   EA_CHI  EA_CHI_z
+ 2022 1.160480  2.195820
+ 2015 1.097927  1.593182
+ 2023 1.094426  1.559450
+ 2025 1.084125  1.460217
+ 2011 1.072190  1.345230
+ 2024 1.024666  0.887384
+ 2013 1.011092  0.756612
+ 1986 1.001245  0.661749
+ 2021 0.999376  0.643737
+ 1997 0.989657  0.550104
+
+Done.

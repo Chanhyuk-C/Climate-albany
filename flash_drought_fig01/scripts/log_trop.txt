@@ -1,0 +1,18 @@
+indices...
+loading OLR/precip/SST ...
+
+================ TROPICAL LINKAGE TEST ================
+
+--- Pathway1 KJ ---
+  WNP/Phil (5-20N,120-150E)        OLR r=+0.27  precip r=+0.20  | SST_JA r=+0.07  SST_MAM r=+0.38*
+  SCS (5-20N,105-120E)             OLR r=+0.18  precip r=-0.01  | SST_JA r=-0.19  SST_MAM r=+0.05 
+  BoB/Indian (8-22N,75-100E)       OLR r=+0.09  precip r=+0.08  | SST_JA r=-0.12  SST_MAM r=+0.21 
+  MaritimeCont (10S-5N,100-140E)   OLR r=+0.21  precip r=+0.15  | SST_JA r=+0.08  SST_MAM r=+0.06 
+
+--- Pathway2 EA ---
+  WNP/Phil (5-20N,120-150E)        OLR r=+0.13  precip r=+0.02  | SST_JA r=+0.38* SST_MAM r=+0.10 
+  SCS (5-20N,105-120E)             OLR r=+0.32* precip r=+0.21  | SST_JA r=+0.13  SST_MAM r=+0.20 
+  BoB/Indian (8-22N,75-100E)       OLR r=+0.37* precip r=+0.40* | SST_JA r=+0.09  SST_MAM r=+0.33*
+  MaritimeCont (10S-5N,100-140E)   OLR r=+0.38* precip r=+0.37* | SST_JA r=+0.36* SST_MAM r=+0.34*
+
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/diag_tropical_linkage_test.png

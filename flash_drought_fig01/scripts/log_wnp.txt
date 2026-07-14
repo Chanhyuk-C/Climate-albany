@@ -1,0 +1,16 @@
+loading JA Z200/Z500/Z850 ...
+
+============ WNPSH & PJ LINKAGE ============
+  WNPSH(Z500) ~ KJ                   r=-0.249 (p=0.112)
+  WNPSH(Z500) ~ EA                   r=+0.198 (p=0.209)
+  WNPSH ~ KJ | controlling EA        r=-0.407 (p=0.007)
+  WNPSH ~ EA | controlling KJ        r=+0.381 (p=0.013)
+  PJ dipole(Z850) ~ KJ               r=-0.318 (p=0.040)
+  PJ dipole(Z850) ~ EA               r=+0.025 (p=0.873)
+  PJ ~ KJ | controlling EA           r=-0.381 (p=0.013)
+
+============ VERTICAL STRUCTURE (reg coeff of own-box Z on own index, m/sigma) ============
+  KJ high  Z200= 30.9  Z500= 12.9  Z850=  3.3
+  EA high  Z200= 25.5  Z500=  7.6  Z850= -0.8
+
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/diag_WNPSH_two_pathways.png

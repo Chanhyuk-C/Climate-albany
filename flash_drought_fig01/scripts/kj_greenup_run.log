@@ -1,0 +1,53 @@
+CHI column: Korea-Japan_CHI
+
+[1/4] Loading GIMMS LAI ...
+[2/4] Loading GlobMap LAI ...
+[3/4] Loading ERA5 LAI ...
+[4/4] Loading spring SM (KJ, MAM) ...
+
+=== Correlation Matrix: LAI metric vs KJ CHI (detrended) ===
+  Mar-Jan    GIMMS   : r_det=0.327 (†), r_raw=0.264
+  Mar-Jan    GlobMap : r_det=-0.203 (n.s.), r_raw=-0.228
+  Mar-Jan    ERA5    : r_det=-0.050 (n.s.), r_raw=-0.053
+  Apr-Jan    GIMMS   : r_det=0.228 (n.s.), r_raw=0.149
+  Apr-Jan    GlobMap : r_det=-0.173 (n.s.), r_raw=-0.088
+  Apr-Jan    ERA5    : r_det=0.180 (n.s.), r_raw=nan
+  Mar-Feb    GIMMS   : r_det=0.386 (*), r_raw=0.355
+  Mar-Feb    GlobMap : r_det=-0.046 (n.s.), r_raw=-0.085
+  Mar-Feb    ERA5    : r_det=0.050 (n.s.), r_raw=0.053
+  Apr-Feb    GIMMS   : r_det=0.237 (n.s.), r_raw=0.168
+  Apr-Feb    GlobMap : r_det=-0.109 (n.s.), r_raw=-0.034
+  Apr-Feb    ERA5    : r_det=0.050 (n.s.), r_raw=0.053
+  MAM mean   GIMMS   : r_det=0.286 (†), r_raw=0.141
+  MAM mean   GlobMap : r_det=0.219 (n.s.), r_raw=0.215
+  MAM mean   ERA5    : r_det=-0.050 (n.s.), r_raw=-0.053
+  FM mean    GIMMS   : r_det=0.333 (*), r_raw=0.196
+  FM mean    GlobMap : r_det=0.337 (*), r_raw=0.301
+  FM mean    ERA5    : r_det=-0.050 (n.s.), r_raw=-0.053
+
+=== Physical Pathway ===
+  Green-up → Spring SM    : r=-0.304  †
+  Spring SM → CHI         : r=-0.163  n.s.
+  Green-up → CHI (direct) : r=0.327  †
+  Partial r(GU,CHI|SM)    : r=0.295  †
+  Partial r(SM,CHI|GU)    : r=-0.066  n.s.
+
+=== All metrics vs SM ===
+  GIMMS Mar-Jan    → SM: r=-0.304 †
+  GIMMS Apr-Jan    → SM: r=-0.233 n.s.
+  GIMMS Mar-Feb    → SM: r=-0.232 n.s.
+  GIMMS Apr-Feb    → SM: r=-0.208 n.s.
+  GIMMS MAM mean   → SM: r=-0.153 n.s.
+  GIMMS FM mean    → SM: r=-0.244 n.s.
+
+=== Jackknife (GIMMS Mar-Jan → KJ CHI, detrended) ===
+  Full r=0.327, JK range: [0.254, 0.365]
+  JK r<0.10: 0 years  (sign change if<0: 0)
+  GIMMS: r=0.327 †, JK [0.25, 0.37]
+  GlobMap: r=-0.203 n.s., JK [-0.29, 0.04]
+  ERA5: r=-0.050 n.s., JK [-0.11, 0.01]
+
+Plotting ...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_KJ_greenup.png
+Done.

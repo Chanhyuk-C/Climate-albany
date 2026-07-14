@@ -1,0 +1,21 @@
+Loading Z500 pentad file ...
+  Total pentads: 3329, JA pentads: 552
+  Unique JA pentad positions: 24
+
+=== Correlations: Z500 metrics vs KJ CHI (detrended) ===
+  Z500 Amplitude (z_amp, gpm)        : r_det=0.336 *  r_raw=0.299
+  Stationarity Index (z_snr)         : r_det=0.349 *  r_raw=0.317
+  Lag-1 AC (z_lag1)                  : r_det=-0.020 n.s.  r_raw=-0.019
+  Variability↓ (z_std, gpm)          : r_det=0.309 *  r_raw=-0.309
+  Persistence (z_persist)            : r_det=0.244 n.s.  r_raw=0.238
+  Max consec. (z_consec, pent)       : r_det=0.174 n.s.  r_raw=0.170
+
+Top-7 CHI years: [1982 2025 1988 2018 2014 1994 1989] → CHI=[1.27512348 1.32127547 1.37097263 1.45687997 1.55104828 1.56662571
+ 1.83935392]
+Bot-7 CHI years: [2005 1983 2009 2002 1992 2020 2007] → CHI=[0.57732666 0.58549291 0.65902191 0.72207046 0.73251987 0.81097615
+ 0.83641893]
+
+Plotting ...
+
+Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_CHI_Z500_stationarity.png
+Done.

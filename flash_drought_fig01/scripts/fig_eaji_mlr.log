@@ -1,0 +1,40 @@
+Computing EAJI...
+  EAJI valid: 43/43
+Loading T2m (TP SAT)...
+Can't create file '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Traceback (most recent call last):
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 538, in from_indexpath_or_filestream
+    with compat_create_exclusive(indexpath) as new_index_file:
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/contextlib.py", line 119, in __enter__
+    return next(self.gen)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 504, in compat_create_exclusive
+    fd = os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL)
+PermissionError: [Errno 13] Permission denied: '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Can't read index file '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+Traceback (most recent call last):
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/site-packages/cfgrib/messages.py", line 548, in from_indexpath_or_filestream
+    index_mtime = os.path.getmtime(indexpath)
+  File "/home/ChanhyukChoi/anaconda3/envs/py39/lib/python3.9/genericpath.py", line 55, in getmtime
+    return os.stat(filename).st_mtime
+FileNotFoundError: [Errno 2] No such file or directory: '/data1/ERA5/single_level/monthly_1.0/2m_temperature/ERA5m_194001-202602.grib.5b7b6.idx'
+  TP SAT entries: 215
+Loading IO_BW SST...
+  IO_BW entries: 215
+Building seasonal indices...
+
+===== Multiple Regression: TP SAT + IO_BW → EAJI =====
+
+Season     R²_adj      p_F     β_TP    p_TP     β_IO    p_IO    r_TP    r_IO
+FM        -0.023   0.5885  +0.439   0.6368  -2.653   0.3464  +0.064  -0.144
+MAM       +0.102★  0.0436  +2.752*  0.0292  -3.306   0.2615  +0.342  -0.189
+AMJ       +0.082   0.0674  +2.549   0.0786  -4.283   0.1761  +0.291  -0.234
+MJ        +0.096   0.0503  +2.375   0.0835  -4.408   0.1541  +0.306  -0.266
+
+VIF (MAM): TP SAT=1.00, IO_BW=1.00
+Correlation between predictors (MAM): r=-0.066, p=0.6748
+
+Plotting...
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_EAJI_MLR_TPSAT_IOBW.png
+  Saved: /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/Fig_EAJI_MLR_R2comparison.png
+
+All done.

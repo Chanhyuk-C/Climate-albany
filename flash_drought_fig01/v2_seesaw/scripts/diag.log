@@ -1,0 +1,46 @@
+Loading JA Z200/U200/V200 (+Z850)...
+1982 1983 1984 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994 1995 1996 1997 1998 1999 2000 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 
+DBG z2 finite=1.000 lats=[80. 79.]..[1. 0.] nlat=81 nlon=360
+DBG kj finite=1.000 kj_std finite=1.000 la.sum=16 lo.sum=26 w.sum=11.758
+DBG z2_reg finite=1.000
+
+=== WAF orientation diagnostics ===
+global max|F|=33.6141  z2_reg max|.|=44.59 m/sigma
+Midlat jet corridor 35-50N,40-120E : |Fx|=0.0675 |Fy|=0.0550  Fy/Ftot=0.45
+Tropical WNP 10-25N,120-150E       : |Fx|=0.0070 |Fy|=0.0117  Fy/Ftot=0.62
+v200 sign-changes along 40N (0-140E): 7  (Silk-Road wavetrain if >=4)
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/diagnostics/diag_Pathway1_WAF_origin.png
+indices...
+loading OLR/precip/SST ...
+
+================ TROPICAL LINKAGE TEST ================
+
+--- Pathway1 KJ ---
+  WNP/Phil (5-20N,120-150E)        OLR r=+0.27  precip r=+0.20  | SST_JA r=+0.07  SST_MAM r=+0.38*
+  SCS (5-20N,105-120E)             OLR r=+0.18  precip r=-0.01  | SST_JA r=-0.19  SST_MAM r=+0.05 
+  BoB/Indian (8-22N,75-100E)       OLR r=+0.09  precip r=+0.08  | SST_JA r=-0.12  SST_MAM r=+0.21 
+  MaritimeCont (10S-5N,100-140E)   OLR r=+0.21  precip r=+0.15  | SST_JA r=+0.08  SST_MAM r=+0.06 
+
+--- Pathway2 EA ---
+  WNP/Phil (5-20N,120-150E)        OLR r=+0.13  precip r=+0.02  | SST_JA r=+0.38* SST_MAM r=+0.10 
+  SCS (5-20N,105-120E)             OLR r=+0.32* precip r=+0.21  | SST_JA r=+0.13  SST_MAM r=+0.20 
+  BoB/Indian (8-22N,75-100E)       OLR r=+0.37* precip r=+0.40* | SST_JA r=+0.09  SST_MAM r=+0.33*
+  MaritimeCont (10S-5N,100-140E)   OLR r=+0.38* precip r=+0.37* | SST_JA r=+0.36* SST_MAM r=+0.34*
+
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/diagnostics/diag_tropical_linkage_test.png
+loading JA Z200/Z500/Z850 ...
+
+============ WNPSH & PJ LINKAGE ============
+  WNPSH(Z500) ~ KJ                   r=-0.249 (p=0.112)
+  WNPSH(Z500) ~ EA                   r=+0.198 (p=0.209)
+  WNPSH ~ KJ | controlling EA        r=-0.407 (p=0.007)
+  WNPSH ~ EA | controlling KJ        r=+0.381 (p=0.013)
+  PJ dipole(Z850) ~ KJ               r=-0.318 (p=0.040)
+  PJ dipole(Z850) ~ EA               r=+0.025 (p=0.873)
+  PJ ~ KJ | controlling EA           r=-0.381 (p=0.013)
+
+============ VERTICAL STRUCTURE (reg coeff of own-box Z on own index, m/sigma) ============
+  KJ high  Z200= 30.9  Z500= 12.9  Z850=  3.3
+  EA high  Z200= 25.5  Z500=  7.6  Z850= -0.8
+
+SAVED /data1/backup/ChanhyukChoi/001.SPS_personal/03.Analysis/Flash_drought/004.Teleconnection/figure01/EastAsia/true_vertical_overlap/FINAL_QUALITY/v2_seesaw/diagnostics/diag_WNPSH_two_pathways.png
